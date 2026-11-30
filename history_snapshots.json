@@ -3472,6 +3472,118 @@
           "latest_close": 235.0
         }
       ]
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "stock_ids": [
+        "7717",
+        "7788",
+        "2413",
+        "3665",
+        "8299",
+        "2451",
+        "6285",
+        "2345",
+        "6190",
+        "6614",
+        "2316",
+        "3661",
+        "6669",
+        "5351",
+        "3491"
+      ],
+      "top15": [
+        {
+          "rank": 1,
+          "stock_id": "7717",
+          "stock_name": "萊德光電-KY",
+          "latest_close": 611.0
+        },
+        {
+          "rank": 2,
+          "stock_id": "7788",
+          "stock_name": "松川精密",
+          "latest_close": 233.5
+        },
+        {
+          "rank": 3,
+          "stock_id": "2413",
+          "stock_name": "環科",
+          "latest_close": 59.4
+        },
+        {
+          "rank": 4,
+          "stock_id": "3665",
+          "stock_name": "貿聯-KY",
+          "latest_close": 1825.0
+        },
+        {
+          "rank": 5,
+          "stock_id": "8299",
+          "stock_name": "群聯",
+          "latest_close": 1735.0
+        },
+        {
+          "rank": 6,
+          "stock_id": "2451",
+          "stock_name": "創見",
+          "latest_close": 247.0
+        },
+        {
+          "rank": 7,
+          "stock_id": "6285",
+          "stock_name": "啟碁",
+          "latest_close": 216.0
+        },
+        {
+          "rank": 8,
+          "stock_id": "2345",
+          "stock_name": "智邦",
+          "latest_close": 1620.0
+        },
+        {
+          "rank": 9,
+          "stock_id": "6190",
+          "stock_name": "萬泰科",
+          "latest_close": 73.6
+        },
+        {
+          "rank": 10,
+          "stock_id": "6614",
+          "stock_name": "資拓宏宇",
+          "latest_close": 48.6
+        },
+        {
+          "rank": 11,
+          "stock_id": "2316",
+          "stock_name": "楠梓電",
+          "latest_close": 128.5
+        },
+        {
+          "rank": 12,
+          "stock_id": "3661",
+          "stock_name": "世芯-KY",
+          "latest_close": 3950.0
+        },
+        {
+          "rank": 13,
+          "stock_id": "6669",
+          "stock_name": "緯穎",
+          "latest_close": 1735.0
+        },
+        {
+          "rank": 14,
+          "stock_id": "5351",
+          "stock_name": "鈺創",
+          "latest_close": 94.1
+        },
+        {
+          "rank": 15,
+          "stock_id": "3491",
+          "stock_name": "昇達科",
+          "latest_close": 1625.0
+        }
+      ]
     }
   }
 }
