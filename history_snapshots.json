@@ -3584,6 +3584,118 @@
           "latest_close": 1625.0
         }
       ]
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "stock_ids": [
+        "3665",
+        "7788",
+        "8299",
+        "7717",
+        "6614",
+        "2345",
+        "3661",
+        "2355",
+        "2059",
+        "2451",
+        "7828",
+        "3653",
+        "2408",
+        "1560",
+        "3037"
+      ],
+      "top15": [
+        {
+          "rank": 1,
+          "stock_id": "3665",
+          "stock_name": "貿聯-KY",
+          "latest_close": 1825.0
+        },
+        {
+          "rank": 2,
+          "stock_id": "7788",
+          "stock_name": "松川精密",
+          "latest_close": 233.0
+        },
+        {
+          "rank": 3,
+          "stock_id": "8299",
+          "stock_name": "群聯",
+          "latest_close": 1830.0
+        },
+        {
+          "rank": 4,
+          "stock_id": "7717",
+          "stock_name": "萊德光電-KY",
+          "latest_close": 672.0
+        },
+        {
+          "rank": 5,
+          "stock_id": "6614",
+          "stock_name": "資拓宏宇",
+          "latest_close": 52.0
+        },
+        {
+          "rank": 6,
+          "stock_id": "2345",
+          "stock_name": "智邦",
+          "latest_close": 1650.0
+        },
+        {
+          "rank": 7,
+          "stock_id": "3661",
+          "stock_name": "世芯-KY",
+          "latest_close": 4230.0
+        },
+        {
+          "rank": 8,
+          "stock_id": "2355",
+          "stock_name": "敬鵬",
+          "latest_close": 71.6
+        },
+        {
+          "rank": 9,
+          "stock_id": "2059",
+          "stock_name": "川湖",
+          "latest_close": 7845.0
+        },
+        {
+          "rank": 10,
+          "stock_id": "2451",
+          "stock_name": "創見",
+          "latest_close": 251.5
+        },
+        {
+          "rank": 11,
+          "stock_id": "7828",
+          "stock_name": "創新服務",
+          "latest_close": 1445.0
+        },
+        {
+          "rank": 12,
+          "stock_id": "3653",
+          "stock_name": "健策",
+          "latest_close": 5305.0
+        },
+        {
+          "rank": 13,
+          "stock_id": "2408",
+          "stock_name": "南亞科",
+          "latest_close": 369.0
+        },
+        {
+          "rank": 14,
+          "stock_id": "1560",
+          "stock_name": "中砂",
+          "latest_close": 760.0
+        },
+        {
+          "rank": 15,
+          "stock_id": "3037",
+          "stock_name": "欣興",
+          "latest_close": 781.0
+        }
+      ]
     }
   }
 }
