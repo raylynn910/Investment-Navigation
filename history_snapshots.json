@@ -3696,6 +3696,118 @@
           "latest_close": 781.0
         }
       ]
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "stock_ids": [
+        "6140",
+        "6870",
+        "7765",
+        "8299",
+        "6614",
+        "2383",
+        "4576",
+        "7717",
+        "5351",
+        "3691",
+        "2408",
+        "2464",
+        "5274",
+        "6690",
+        "6213"
+      ],
+      "top15": [
+        {
+          "rank": 1,
+          "stock_id": "6140",
+          "stock_name": "訊達電腦",
+          "latest_close": 38.25
+        },
+        {
+          "rank": 2,
+          "stock_id": "6870",
+          "stock_name": "騰雲",
+          "latest_close": 606.0
+        },
+        {
+          "rank": 3,
+          "stock_id": "7765",
+          "stock_name": "中華資安",
+          "latest_close": 335.5
+        },
+        {
+          "rank": 4,
+          "stock_id": "8299",
+          "stock_name": "群聯",
+          "latest_close": 1770.0
+        },
+        {
+          "rank": 5,
+          "stock_id": "6614",
+          "stock_name": "資拓宏宇",
+          "latest_close": 49.9
+        },
+        {
+          "rank": 6,
+          "stock_id": "2383",
+          "stock_name": "台光電",
+          "latest_close": 4180.0
+        },
+        {
+          "rank": 7,
+          "stock_id": "4576",
+          "stock_name": "大銀微系統",
+          "latest_close": 223.0
+        },
+        {
+          "rank": 8,
+          "stock_id": "7717",
+          "stock_name": "萊德光電-KY",
+          "latest_close": 688.0
+        },
+        {
+          "rank": 9,
+          "stock_id": "5351",
+          "stock_name": "鈺創",
+          "latest_close": 94.1
+        },
+        {
+          "rank": 10,
+          "stock_id": "3691",
+          "stock_name": "碩禾",
+          "latest_close": 127.0
+        },
+        {
+          "rank": 11,
+          "stock_id": "2408",
+          "stock_name": "南亞科",
+          "latest_close": 357.5
+        },
+        {
+          "rank": 12,
+          "stock_id": "2464",
+          "stock_name": "盟立",
+          "latest_close": 170.5
+        },
+        {
+          "rank": 13,
+          "stock_id": "5274",
+          "stock_name": "信驊",
+          "latest_close": 11165.0
+        },
+        {
+          "rank": 14,
+          "stock_id": "6690",
+          "stock_name": "安碁資訊",
+          "latest_close": 232.0
+        },
+        {
+          "rank": 15,
+          "stock_id": "6213",
+          "stock_name": "聯茂",
+          "latest_close": 516.0
+        }
+      ]
     }
   }
 }
