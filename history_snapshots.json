@@ -4368,6 +4368,118 @@
           "latest_close": 168.0
         }
       ]
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "stock_ids": [
+        "7714",
+        "5490",
+        "6690",
+        "6245",
+        "8234",
+        "4576",
+        "7717",
+        "7765",
+        "8996",
+        "6870",
+        "3029",
+        "5274",
+        "6957",
+        "3498",
+        "2313"
+      ],
+      "top15": [
+        {
+          "rank": 1,
+          "stock_id": "7714",
+          "stock_name": "創泓科技",
+          "latest_close": 207.0
+        },
+        {
+          "rank": 2,
+          "stock_id": "5490",
+          "stock_name": "同亨",
+          "latest_close": 41.55
+        },
+        {
+          "rank": 3,
+          "stock_id": "6690",
+          "stock_name": "安碁資訊",
+          "latest_close": 325.0
+        },
+        {
+          "rank": 4,
+          "stock_id": "6245",
+          "stock_name": "立端",
+          "latest_close": 118.5
+        },
+        {
+          "rank": 5,
+          "stock_id": "8234",
+          "stock_name": "新漢",
+          "latest_close": 66.0
+        },
+        {
+          "rank": 6,
+          "stock_id": "4576",
+          "stock_name": "大銀微系統",
+          "latest_close": 256.0
+        },
+        {
+          "rank": 7,
+          "stock_id": "7717",
+          "stock_name": "萊德光電-KY",
+          "latest_close": 726.0
+        },
+        {
+          "rank": 8,
+          "stock_id": "7765",
+          "stock_name": "中華資安",
+          "latest_close": 431.5
+        },
+        {
+          "rank": 9,
+          "stock_id": "8996",
+          "stock_name": "高力",
+          "latest_close": 1290.0
+        },
+        {
+          "rank": 10,
+          "stock_id": "6870",
+          "stock_name": "騰雲",
+          "latest_close": 632.0
+        },
+        {
+          "rank": 11,
+          "stock_id": "3029",
+          "stock_name": "零壹",
+          "latest_close": 150.0
+        },
+        {
+          "rank": 12,
+          "stock_id": "5274",
+          "stock_name": "信驊",
+          "latest_close": 11915.0
+        },
+        {
+          "rank": 13,
+          "stock_id": "6957",
+          "stock_name": "裕慶-KY",
+          "latest_close": 537.0
+        },
+        {
+          "rank": 14,
+          "stock_id": "3498",
+          "stock_name": "陽程",
+          "latest_close": 174.0
+        },
+        {
+          "rank": 15,
+          "stock_id": "2313",
+          "stock_name": "華通",
+          "latest_close": 226.0
+        }
+      ]
     }
   }
 }
