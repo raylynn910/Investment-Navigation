@@ -4592,6 +4592,118 @@
           "latest_close": 129.5
         }
       ]
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "stock_ids": [
+        "6590",
+        "5490",
+        "6245",
+        "7714",
+        "6690",
+        "7765",
+        "6221",
+        "3564",
+        "1795",
+        "3147",
+        "6140",
+        "7767",
+        "6614",
+        "8234",
+        "3029"
+      ],
+      "top15": [
+        {
+          "rank": 1,
+          "stock_id": "6590",
+          "stock_name": "普鴻",
+          "latest_close": 186.0
+        },
+        {
+          "rank": 2,
+          "stock_id": "5490",
+          "stock_name": "同亨",
+          "latest_close": 43.0
+        },
+        {
+          "rank": 3,
+          "stock_id": "6245",
+          "stock_name": "立端",
+          "latest_close": 122.5
+        },
+        {
+          "rank": 4,
+          "stock_id": "7714",
+          "stock_name": "創泓科技",
+          "latest_close": 211.0
+        },
+        {
+          "rank": 5,
+          "stock_id": "6690",
+          "stock_name": "安碁資訊",
+          "latest_close": 327.5
+        },
+        {
+          "rank": 6,
+          "stock_id": "7765",
+          "stock_name": "中華資安",
+          "latest_close": 457.5
+        },
+        {
+          "rank": 7,
+          "stock_id": "6221",
+          "stock_name": "晉泰",
+          "latest_close": 45.55
+        },
+        {
+          "rank": 8,
+          "stock_id": "3564",
+          "stock_name": "其陽",
+          "latest_close": 66.1
+        },
+        {
+          "rank": 9,
+          "stock_id": "1795",
+          "stock_name": "美時",
+          "latest_close": 139.0
+        },
+        {
+          "rank": 10,
+          "stock_id": "3147",
+          "stock_name": "大綜",
+          "latest_close": 308.5
+        },
+        {
+          "rank": 11,
+          "stock_id": "6140",
+          "stock_name": "訊達電腦",
+          "latest_close": 39.7
+        },
+        {
+          "rank": 12,
+          "stock_id": "7767",
+          "stock_name": "仁大資訊",
+          "latest_close": 75.4
+        },
+        {
+          "rank": 13,
+          "stock_id": "6614",
+          "stock_name": "資拓宏宇",
+          "latest_close": 61.4
+        },
+        {
+          "rank": 14,
+          "stock_id": "8234",
+          "stock_name": "新漢",
+          "latest_close": 62.3
+        },
+        {
+          "rank": 15,
+          "stock_id": "3029",
+          "stock_name": "零壹",
+          "latest_close": 150.0
+        }
+      ]
     }
   }
 }
