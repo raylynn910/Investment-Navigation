@@ -5040,6 +5040,118 @@
           "latest_close": 47.6
         }
       ]
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "stock_ids": [
+        "1795",
+        "5490",
+        "6245",
+        "3147",
+        "8926",
+        "8234",
+        "6614",
+        "3564",
+        "7750",
+        "6166",
+        "2395",
+        "6231",
+        "7767",
+        "7765",
+        "3260"
+      ],
+      "top15": [
+        {
+          "rank": 1,
+          "stock_id": "1795",
+          "stock_name": "美時",
+          "latest_close": 176.5
+        },
+        {
+          "rank": 2,
+          "stock_id": "5490",
+          "stock_name": "同亨",
+          "latest_close": 50.5
+        },
+        {
+          "rank": 3,
+          "stock_id": "6245",
+          "stock_name": "立端",
+          "latest_close": 140.0
+        },
+        {
+          "rank": 4,
+          "stock_id": "3147",
+          "stock_name": "大綜",
+          "latest_close": 396.5
+        },
+        {
+          "rank": 5,
+          "stock_id": "8926",
+          "stock_name": "台汽電",
+          "latest_close": 54.7
+        },
+        {
+          "rank": 6,
+          "stock_id": "8234",
+          "stock_name": "新漢",
+          "latest_close": 78.4
+        },
+        {
+          "rank": 7,
+          "stock_id": "6614",
+          "stock_name": "資拓宏宇",
+          "latest_close": 78.1
+        },
+        {
+          "rank": 8,
+          "stock_id": "3564",
+          "stock_name": "其陽",
+          "latest_close": 63.6
+        },
+        {
+          "rank": 9,
+          "stock_id": "7750",
+          "stock_name": "新代",
+          "latest_close": 1630.0
+        },
+        {
+          "rank": 10,
+          "stock_id": "6166",
+          "stock_name": "凌華",
+          "latest_close": 127.0
+        },
+        {
+          "rank": 11,
+          "stock_id": "2395",
+          "stock_name": "研華",
+          "latest_close": 776.0
+        },
+        {
+          "rank": 12,
+          "stock_id": "6231",
+          "stock_name": "系微",
+          "latest_close": 250.0
+        },
+        {
+          "rank": 13,
+          "stock_id": "7767",
+          "stock_name": "仁大資訊",
+          "latest_close": 92.9
+        },
+        {
+          "rank": 14,
+          "stock_id": "7765",
+          "stock_name": "中華資安",
+          "latest_close": 516.0
+        },
+        {
+          "rank": 15,
+          "stock_id": "3260",
+          "stock_name": "威剛",
+          "latest_close": 318.0
+        }
+      ]
     }
   }
 }
